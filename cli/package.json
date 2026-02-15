@@ -1,0 +1,26 @@
+{
+  "name": "chat-cli",
+  "version": "1.0.0",
+  "description": "Terminal based real-time chat application",
+  "main": "index.js",
+  "bin": {
+    "chat-cli": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cli-width": "^4.1.0",
+    "dotenv": "^17.3.1",
+    "inquirer": "^13.2.4",
+    "ora": "^9.3.0",
+    "readline": "^1.3.0",
+    "ws": "^8.19.0"
+  },
+  "preferGlobal": true
+}
