@@ -18,6 +18,15 @@ app.get("/", (req, res) => {
   res.send("Chat CLI WebSocket Server is running");
 });
 
+app.get("/health", (req, res) => {
+  res.status(200).json({
+    status: "ok",
+    uptime: process.uptime(),
+    rooms: rooms.size,
+    timestamp: Date.now(),
+  });
+});
+
 const server = http.createServer(app);
 server.keepAliveTimeout = 120000;
 server.headersTimeout = 120000;
